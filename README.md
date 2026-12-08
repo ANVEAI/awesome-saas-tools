@@ -3,6 +3,8 @@
 
 ## Tools
 
+- [FairValid](https://fairvalid.com) — Email verification and verified B2B contact discovery; account required, with 300 shared free credits per month and optional paid top-ups.
+
 VoiceForms — [AI Voice Forms](https://voiceforms.anvevoice.app) that get **85% completion rates**. Drop-in replacement for traditional forms. Respondents speak instead of type — 3x faster, higher quality data. Free tier available. Embed with one line of code. ([GitHub](https://github.com/ANVEAI/lyrical-engine-hub))
 
 ## Contributing
